@@ -3,6 +3,7 @@
 import SummaryCards from '@/components/dashboard/SummaryCards';
 import CategoryChart from '@/components/dashboard/CategoryChart';
 import MonthlyTrendChart from '@/components/dashboard/MonthlyTrendChart';
+import MonthlyInsights from '@/components/dashboard/MonthlyInsights';
 import RecentExpenses from '@/components/dashboard/RecentExpenses';
 import ExportButton from '@/components/expenses/ExportButton';
 import Link from 'next/link';
@@ -38,6 +39,9 @@ export default function DashboardPage() {
         <CategoryChart />
         <MonthlyTrendChart />
       </div>
+
+      {/* Monthly Insights */}
+      <MonthlyInsights />
 
       {/* Recent Expenses */}
       <RecentExpenses />
